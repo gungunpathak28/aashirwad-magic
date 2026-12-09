@@ -14,6 +14,7 @@ npm install
 npm run dev
 ```
 
+
 Open the printed local URL, click **Start Camera**, allow permission, and
 raise an open palm toward the screen.
 
